@@ -1,5 +1,8 @@
 <?php
 
+/**
+ * A student registered with the school.
+ */
 class Student
 {
     public function __construct(
@@ -7,6 +10,8 @@ class Student
         public string $firstName,
         public string $surname
     ) {
+        // Business rule: all three fields are mandatory.
+        // trim() makes sure that spaces alone count as blank.
         if (trim($admissionNumber) === '') {
             throw new InvalidArgumentException('Admission number is required.');
         }
