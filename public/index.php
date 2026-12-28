@@ -46,6 +46,7 @@ function escape(string $text): string
 <head>
     <meta charset="UTF-8">
     <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <h1>Student Registration</h1>

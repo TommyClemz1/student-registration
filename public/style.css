@@ -1,0 +1,44 @@
+/* A school-green theme with the form on a white card. */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #eef3f0;
+    color: #1c2b24;
+    max-width: 26rem;
+    margin: 3rem auto;
+    padding: 0 1rem;
+}
+
+h1 { color: #14533c; }
+
+form {
+    background: #ffffff;
+    padding: 1.5rem;
+    border-top: 6px solid #14533c;
+    border-radius: 6px;
+}
+
+input {
+    box-sizing: border-box;
+    width: 100%;
+    margin-top: 0.3rem;
+    padding: 0.6rem;
+    font: inherit;
+    border: 1px solid #9bb0a5;
+    border-radius: 4px;
+}
+
+button {
+    padding: 0.6rem 1.1rem;
+    font: inherit;
+    color: #14533c;
+    background: #ffffff;
+    border: 1px solid #14533c;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Register is the main action, so it is filled in. */
+button[value="register"] {
+    color: #ffffff;
+    background: #14533c;
+}
